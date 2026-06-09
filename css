@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agro Negócio Sustentável</title>
+<style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family: 'Arial', sans-serif; }
+    body { background: #e6f2ff; color: #1a3d1a; line-height:1.6; }
+
+    header {
+        background: #339966;
+        color: white;
+        padding: 20px 0;
+        text-align: center;
+        position: sticky;
+        top:0;
+        z-index: 1000;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    nav {
+        display: flex;
+        justify-content: center;
+        background: #66cc99;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        padding: 15px 20px;
+        font-weight: bold;
+        transition: background 0.3s;
+    }
+
+    nav a:hover {
+        background: #55aa88;
+    }
+
+    .hero {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 300px;
+        background: linear-gradient(to right, #339966, #66cc99);
+        color: white;
+        font-size: 2em;
+        text-align: center;
+        padding: 0 20px;
+    }
+
+    .container {
+        width: 90%;
+        max-width: 1200px;
+        margin: 40px auto;
+    }
+
+    h2 {
+        text-align: center;
+        color: #006633;
+        margin-bottom: 20px;
+    }
+
+    .projects {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+
+    .card {
+        background: #ccffcc;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        transition: transform 0.3s, background 0.3s;
+        cursor: pointer;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .card:hover {
+        transform: scale(1.05);
+        background: #b3e6b3;
+    }
+
+    .card-content {
+        max-height: 150px;
+        overflow: hidden;
+        transition: max-height 0.5s ease;
+    }
+
+    .card.open .card-content {
+        max-height: 500px;
+    }
+
+    .card h3 {
+        margin-bottom: 10px;
+        color: #004d00;
+    }
+
+    .card p {
+        margin-bottom: 10px;
+    }
+
+    .see-more {
+        color: #006633;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    footer {
+        background: #339966;
+        color: white;
+        text-align: center;
+        padding: 20px 0;
+        margin-top: 40px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Agro Negócio Sustentável</h1>
+</header>
+
+<nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#contato">Contato</a>
+</nav>
+
+<div class="hero">
+    Cultivando o Futuro Sustentável e Inovador
+</div>
+
+<div class="container" id="sobre">
+    <h2>Sobre Nós</h2>
+    <p style="text-align:center; max-width: 800px; margin: 0 auto;">
+        Transformamos práticas agrícolas com sustentabilidade, tecnologia e inovação, garantindo alimentos saudáveis e preservando o meio ambiente. Nossos projetos incentivam o agro negócio sustentável de forma prática e acessível.
+    </p>
+</div>
+
+<div class="container" id="projetos">
+    <h2>Projetos Sustentáveis</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>Horta Orgânica</h3>
+            <div class="card-content">
+                <p>Cultivamos hortas orgânicas sem pesticidas químicos, garantindo alimentos saudáveis para toda a comunidade.</p>
+                <p class="see-more">Ver mais...</p>
+                <p style="display:none;">Aprenda técnicas de compostagem, rotação de culturas e plantio orgânico para manter a terra fértil e saudável.</p>
+            </div>
+        </div>
+        <div class="card">
+            <h3>Irrigação Sustentável</h3>
+            <div class="card-content">
+                <p>Implementamos sistemas de irrigação que economizam água e aumentam a produtividade agrícola.</p>
+                <p class="see-more">Ver mais...</p>
+                <p style="display:none;">Tecnologias como gotejamento, captação de chuva e sensores inteligentes permitem controlar a água de forma eficiente.</p>
+            </div>
+        </div>
+        <div class="card">
+            <h3>Energia Renovável</h3>
+            <div class="card-content">
+                <p>Incorporamos energia solar em nossas operações para reduzir custos e impactos ambientais.</p>
+                <p class="see-more">Ver mais...</p>
+                <p style="display:none;">Instalação de painéis solares e turbinas eólicas permite um agro negócio mais limpo e sustentável.</p>
+            </div>
+        </div>
+        <div class="card">
+            <h3>Educação Ambiental</h3>
+            <div class="card-content">
+                <p>Oferecemos workshops e treinamentos para agricultores e comunidade sobre práticas sustentáveis.</p>
+                <p class="see-more">Ver mais...</p>
+                <p style="display:none;">Cursos sobre manejo sustentável, biodiversidade e técnicas inovadoras ajudam a disseminar conhecimento ecológico.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container" id="contato">
+    <h2>Contato</h2>
+    <p style="text-align:center;">E-mail: <strong>contato@agrosustentavel.com</strong> | Telefone: <strong>(11) 1234-5678</strong></p>
+</div>
+
+<footer>
+    &copy; 2026 Agro Negócio Sustentável. Todos os direitos reservados.
+</footer>
+
+<script>
+    // Função para expandir cards ao clicar
+    document.querySelectorAll('.card').forEach(card => {
+        card.addEventListener('click', () => {
+            card.classList.toggle('open');
+            const extra = card.querySelector('p:nth-of-type(3)');
+            extra.style.display = extra.style.display === 'block' ? 'none' : 'block';
+        });
+    });
+</script>
+
+</body>
+</html>
